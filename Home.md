@@ -1,0 +1,3 @@
+Welcome to the Portugal_capstone wiki!
+
+Portugal is located in southwestern Europe, comprising a continental part and two autonomous regions: the Azores and Madeira archipelagos. Due to a prime location by the Atlantic Ocean. The Portuguese climate is temperate maritime or Mediterranean, temperatures are mild all year round and with many sunny days allied to the vast sea coast becomes a great invitation for foreign tourists to visit. In addition Portugal offers a rich gastronomy based on the Mediterranean diet, excelent wines and differentiated hotels. Proof of this are the numerous awards won in the tourism area. This year Portugal has won 23 World Travel Awards.
